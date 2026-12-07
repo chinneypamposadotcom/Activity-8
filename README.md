@@ -1,3 +1,4 @@
+ HEAD
 # Activity 8 — Table & Media Player
 
 A simple responsive website demonstrating:
@@ -18,3 +19,7 @@ A simple responsive website demonstrating:
 - `script.js` — table search functionality
 
 The student names and records are sample data. Replace them with your own details if required.
+=======
+# Activity-8
+Table &amp; Media Player
+ cfbc1db619f21fcfd091c3eb74d8308852e8bdd2
