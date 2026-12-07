@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 8 | Table & Media Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">WEB DEVELOPMENT ACTIVITY</p>
+      <h1>Activity 8: Table &amp; Media Player</h1>
+      <p class="subtitle">An example of displaying organized information and playing media on a webpage.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel" id="student-table">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SECTION 01</p>
+          <h2>Student Information</h2>
+          <p class="muted">A simple HTML table with sample student records.</p>
+        </div>
+        <label class="search-box" for="tableSearch">
+          <span>Search</span>
+          <input type="search" id="tableSearch" placeholder="Search name or course...">
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No.</th>
+              <th>Student Name</th>
+              <th>Course</th>
+              <th>Year Level</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="studentRows">
+            <tr><td>1</td><td>Chinney Pamposa</td><td>BS Information Technology</td><td>2nd Year</td><td><span class="status">Active</span></td></tr>
+            <tr><td>2</td><td>John Lloyd Pamposa</td><td>Bachelor of Information Technology Management</td><td>4th Year</td><td><span class="status">Active</span></td></tr>
+            <tr><td>3</td><td>Cristian</td><td>BS Criminology</td><td>2nd Year</td><td><span class="status">Active</span></td></tr>
+            <tr><td>4</td><td>Jeric Gudes</td><td>BS Agriculture</td><td>4th Year</td><td><span class="status">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note" id="searchMessage" aria-live="polite">Showing 4 sample records.</p>
+    </section>
+
+    <section class="panel media-section" id="media-player">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SECTION 02</p>
+          <h2>Video Media Player</h2>
+          <p class="muted">Play, pause, or adjust the volume using the video controls.</p>
+        </div>
+      </div>
+
+      <div class="video-frame">
+        <video controls preload="metadata" poster="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser does not support HTML5 video. Please update your browser.
+        </video>
+      </div>
+      <p class="media-caption">Sample video: Flower video from the MDN interactive examples.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Activity 8 — Table &amp; Media Player</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
